@@ -36,7 +36,7 @@ If the answers are "building", "many years" and "yes", you are almost certainly 
 
 ## What architectural powder coating means
 
-**Architectural powder coating** is a dry powder finish, sprayed on and baked, used on building parts. Most often the metal is aluminium, so you will also see it called **architectural aluminum powder coating**.
+[**Architectural powder coating**](https://varunautocoat.com/architectural-powder-coating/) is a dry powder finish, sprayed on and baked, used on building parts. Most often the metal is aluminium, so you will also see it called **architectural aluminum powder coating**.
 
 What sets it apart is the expectation. These parts stay outside for years, so the powder, the pretreatment and the curing are usually specified and tested.
 

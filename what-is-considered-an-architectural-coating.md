@@ -1,7 +1,6 @@
 ---
 title: "What Is Considered an Architectural Coating?"
 description: "What is considered an architectural coating? Learn the 3-question test, how architectural powder coating differs from industrial finishes, and the grey areas."
-canonical_url: "https://varunautocoat.com/what-is-considered-an-architectural-coating"
 ---
 
 # What Is Considered an Architectural Coating?

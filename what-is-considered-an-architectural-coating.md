@@ -7,8 +7,6 @@ description: "What is considered an architectural coating? Learn the 3-question 
 
 > **Quick answer:** An architectural coating is a finish made to protect and decorate parts of a building. In powder coating, the term usually means a tested, exterior-grade finish on aluminium parts such as windows, doors, facades, louvers and railings.
 
-![Aluminium building profiles in different architectural powder coating finishes](images/what-is-considered-an-architectural-coating.jpg)
-
 *Architectural powder coating is judged by how it performs on a building, not by how it looks on day one.*
 
 Ask three people what an architectural coating is and you may get three answers. A painter says wall paint. A facade consultant says a factory finish on aluminium. A regulator may give you a legal definition.
